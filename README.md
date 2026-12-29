@@ -164,7 +164,7 @@ pip install -r requirements.txt
 
 ---
 
-## 🚀 Free Web Deployment (Live Website with Free Domain)
+##  Free Web Deployment (Live Website with Free Domain)
 
 SeqLit is pre-configured with a [`Procfile`](Procfile), [`render.yaml`](render.yaml), and a multi-platform [`Dockerfile`](Dockerfile) for instant 1-click cloud deployment with a free public domain and automatic HTTPS:
 
