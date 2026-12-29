@@ -8,7 +8,7 @@
 
 ---
 
-## 🔬 Core Pipeline Architecture
+##  Core Pipeline Architecture
 
 ```
 Raw sequence (pasted, FASTA, multi-database flat files, 3-letter codes, or gapped alignments)
@@ -51,7 +51,7 @@ Downloadable HTML / PDF Report (Jinja2 + embedded Matplotlib charts)
 
 ---
 
-## 🌟 Key Features & Implementation Details
+##  Key Features & Implementation Details
 
 1. **Universal Multi-Database Input & Validation (PRD FR-1, FR-2, FR-3):**
    - **NCBI GenBank & DDBJ Flat Files:** Directly paste full records; automatically parses sequences between `ORIGIN` and `//`, stripping line numbers and extracting metadata.
@@ -82,11 +82,11 @@ Downloadable HTML / PDF Report (Jinja2 + embedded Matplotlib charts)
    - Automated PubMed querying for confirmed homologs.
    - De-duplication by PMID.
    - Rule-based topic categorization across the 5 domains specified in PRD Section 6:
-     - 🔬 **Structure / Crystallography**
-     - 💊 **Drug / Pharmacology**
-     - 🧬 **Disease / Pathology**
-     - ⚙️ **Function / Mechanism**
-     - 🤝 **Interaction / Complex**
+     -  **Structure / Crystallography**
+     -  **Drug / Pharmacology**
+     -  **Disease / Pathology**
+     -  **Function / Mechanism**
+     -  **Interaction / Complex**
 
 5. **Interactive Dashboard & Reporting (PRD FR-9, FR-10, FR-11):**
    - Responsive UI powered by **Tabler UI** kit and **Lucide** icons.
@@ -99,11 +99,11 @@ Downloadable HTML / PDF Report (Jinja2 + embedded Matplotlib charts)
 
 ---
 
-## 📚 Project Documentation & References
+##  Project Documentation & References
 
-- 📋 **[Product Requirements Document (PRD)](./SeqLit_PRD.md):** Complete specifications, functional requirements (FR-1 to FR-11), acceptance criteria, and system architecture.
-- 🛠️ **[Project Execution Guide](./SeqLit_Project_Execution_Guide.md):** Week-by-week build plan, tech stack analysis, macOS setup instructions, and fallback layers.
-- 🧪 **[Test Log & Ground Truth Verification](./TEST_LOG.md):** Comprehensive test report covering benchmark test sequences (HBB, EBNA-1, INS, TP53), edge cases, and bug fix logs.
+-  **[Product Requirements Document (PRD)](./SeqLit_PRD.md):** Complete specifications, functional requirements (FR-1 to FR-11), acceptance criteria, and system architecture.
+-  **[Project Execution Guide](./SeqLit_Project_Execution_Guide.md):** Week-by-week build plan, tech stack analysis, macOS setup instructions, and fallback layers.
+-  **[Test Log & Ground Truth Verification](./TEST_LOG.md):** Comprehensive test report covering benchmark test sequences (HBB, EBNA-1, INS, TP53), edge cases, and bug fix logs.
 
 ---
 
@@ -146,7 +146,7 @@ SQLit/
 
 ---
 
-## 🚀 Quickstart Guide
+##  Quickstart Guide
 
 ### 1. Installation
 ```bash
@@ -170,11 +170,11 @@ SeqLit is pre-configured with a [`Procfile`](Procfile), [`render.yaml`](render.y
 
 | Platform | Free Domain Example | Auto-Deploy on Push | Free Tier Specs | Setup Time |
 |---|---|---|---|---|
-| **[Render](https://render.com)** *(Recommended)* | `https://seqlit.onrender.com` | ✅ Yes (GitHub) | Free Web Service | 2 minutes |
-| **[Hugging Face Spaces](https://huggingface.co/spaces)** | `https://<user>-seqlit.hf.space` | ✅ Yes (Git / Docker) | 2 vCPU, 16 GB RAM | 2 minutes |
-| **[Koyeb](https://koyeb.com)** | `https://seqlit.koyeb.app` | ✅ Yes (GitHub) | Free Eco nano instance | 2 minutes |
+| **[Render](https://render.com)** *(Recommended)* | `https://seqlit.onrender.com` |  Yes (GitHub) | Free Web Service | 2 minutes |
+| **[Hugging Face Spaces](https://huggingface.co/spaces)** | `https://<user>-seqlit.hf.space` |  Yes (Git / Docker) | 2 vCPU, 16 GB RAM | 2 minutes |
+| **[Koyeb](https://koyeb.com)** | `https://seqlit.koyeb.app` |  Yes (GitHub) | Free Eco nano instance | 2 minutes |
 
-👉 See the complete step-by-step walkthrough in [**`DEPLOYMENT.md`**](DEPLOYMENT.md).
+ See the complete step-by-step walkthrough in [**`DEPLOYMENT.md`**](DEPLOYMENT.md).
 
 ---
 
@@ -201,7 +201,7 @@ python3 -m pytest -v
 
 ---
 
-## 🧪 Benchmark Test Sequences
+##  Benchmark Test Sequences
 
 The application includes built-in benchmark sequences selectable via the **"Load Benchmark Example"** dropdown in the UI:
 
